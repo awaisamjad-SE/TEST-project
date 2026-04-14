@@ -1,0 +1,70 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# ===============================
+# Virtual Environment
+# ===============================
+venv/
+.env
+.env.*
+.envrc
+
+# ===============================
+# Serverless
+# ===============================
+.serverless/
+.serverless_plugins/
+node_modules/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+logs/
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Tests / Coverage
+# ===============================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===============================
+# ML Artifacts (IMPORTANT)
+# ===============================
+models/
+app/ml/artifacts/
+*.pkl
+*.h5
+*.joblib
+*.onnx
+*.keras
+
+# ===============================
+# Jupyter / Research
+# ===============================
+.ipynb_checkpoints/
+notebooks/
+
+# ===============================
+# Build / Cache
+# ===============================
+dist/
+build/
+.cache/

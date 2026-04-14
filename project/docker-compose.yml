@@ -1,0 +1,16 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dysgraphia-fastapi
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_ROOT: /app/models
+      CORS_ORIGINS: ${CORS_ORIGINS:-*}
+      REQUEST_TIMEOUT_SECONDS: ${REQUEST_TIMEOUT_SECONDS:-20}
+      IS_SERVERLESS: "false"
+    volumes:
+      - ./models:/app/models:ro
+    restart: unless-stopped
